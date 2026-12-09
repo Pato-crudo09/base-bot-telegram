@@ -23,7 +23,7 @@ public class ConexionBot extends TelegramLongPollingBot {
     @Override
     public String getBotUsername() {
         // -> LA UNICA LINEA QUE SE CAMBIA: el nombre de tu bot, sin la @
-        return "AQUI_VA_EL_NOMBRE_DE_TU_BOT";
+        return "Joss_Inventario";
     }
 
     @Override
